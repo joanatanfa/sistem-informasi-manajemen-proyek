@@ -1,10 +1,7 @@
-function updateTaskStatus(task, isCompleted) {
-<<<<<<< HEAD
+﻿function updateTaskStatus(task, isCompleted) {
   task.status = isCompleted ? "Selesai" : "Sedang Dikerjakan";
-  task.updatedAt = new Date().toISOString();
-=======
-  task.status = isCompleted ? "DONE" : "IN_PROGRESS";
+  task.statusCode = isCompleted ? "DONE" : "IN_PROGRESS";
   task.progress = isCompleted ? 100 : 50;
->>>>>>> conflict-status-b
+  task.updatedAt = new Date().toISOString();
   return task;
 }

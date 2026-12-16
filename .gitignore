@@ -1,0 +1,21 @@
+﻿# Dependensi
+node_modules/
+
+# Berkas rahasia dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+config/config.local.js
+
+# Log dan berkas sementara
+*.log
+npm-debug.log*
+
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Hasil build
+dist/
+coverage/
