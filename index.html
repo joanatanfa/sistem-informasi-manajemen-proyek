@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Manajemen Proyek</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>Sistem Informasi Manajemen Proyek</h1>
+        <p>Kelola proyek dan pantau pekerjaan dengan mudah.</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h2>Tambah Proyek</h2>
+        <form id="addProjectForm">
+            <input type="text" id="projectName"
+                placeholder="Nama proyek" required>
+
+            <textarea id="projectDescription"
+                placeholder="Deskripsi proyek" required></textarea>
+
+            <button type="submit">Tambah Proyek</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <h2>Daftar Proyek</h2>
+        <div id="projectList">
+            <p>Belum ada proyek.</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Tambah Tugas</h2>
+
+        <form id="addTaskForm">
+            <input type="text" id="taskName"
+                placeholder="Nama tugas" required>
+
+            <select id="taskProject" required>
+                <option value="">Pilih proyek</option>
+            </select>
+
+            <input type="text" id="taskAssignee"
+                placeholder="Nama penanggung jawab" required>
+
+            <select id="taskStatus">
+                <option value="Belum Dikerjakan">Belum Dikerjakan</option>
+                <option value="Sedang Dikerjakan">Sedang Dikerjakan</option>
+                <option value="Selesai">Selesai</option>
+            </select>
+
+            <button type="submit">Tambah Tugas</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <h2>Daftar Tugas</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Tugas</th>
+                        <th>Proyek</th>
+                        <th>Penanggung Jawab</th>
+                        <th>Status Progres</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="taskList">
+                    <tr>
+                        <td colspan="6">Belum ada tugas.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="card statistics">
+        <h2>Statistik Proyek</h2>
+        <div class="stats-grid">
+            <div>
+                <h3 id="totalProjects">0</h3>
+                <p>Total Proyek</p>
+            </div>
+            <div>
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tugas</p>
+            </div>
+            <div>
+                <h3 id="completedTasks">0</h3>
+                <p>Tugas Selesai</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    Sistem Informasi Manajemen Proyek © 2026
+</footer>
+
+</body>
+</html>
